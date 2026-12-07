@@ -1,0 +1,98 @@
+@import './styles/kit.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    overflow: hidden;
+    background-color: #091d2e;
+    color: #091d2e;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+/* HBS Skyline Tear-Off Prompt Paper Card (Station 8) */
+.hbs-paper-card {
+  border-radius: 0 0 24px 24px;
+  border: 1px solid rgba(11, 123, 167, 0.22);
+  border-top: 0;
+  background:
+    linear-gradient(135deg, transparent 50%, #fffdf8 50%) top left / 14px 8px repeat-x,
+    linear-gradient(225deg, transparent 50%, #fffdf8 50%) top left / 14px 8px repeat-x,
+    linear-gradient(180deg, #fffdf8 0%, #f5f9fc 100%) 0 8px / 100% calc(100% - 8px) no-repeat;
+  box-shadow: 0 18px 42px -14px rgba(9, 29, 46, 0.32);
+}
+
+/* Tactile option chips (HBS Skyline) */
+.hbs-chip {
+  min-height: 44px;
+  border-radius: 999px;
+  padding: 0.45rem 0.95rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  border: 1px solid rgba(11, 123, 167, 0.22);
+  background: linear-gradient(180deg, #ffffff 0%, #eef5f9 100%);
+  color: #091d2e;
+  box-shadow: 0 2px 6px -2px rgba(9, 29, 46, 0.08);
+  transition: all 150ms cubic-bezier(0.22, 1, 0.36, 1);
+  cursor: pointer;
+}
+
+.hbs-chip:hover {
+  border-color: rgba(11, 123, 167, 0.45);
+  background: linear-gradient(180deg, #f8fcff 0%, #e4f1f8 100%);
+}
+
+.hbs-chip-active {
+  background: linear-gradient(180deg, #118dbb 0%, #0b7ba7 60%, #00587a 100%);
+  color: #ffffff;
+  border-color: #005373;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.26),
+    0 8px 16px -6px rgba(11, 123, 167, 0.45);
+}
+
+.hbs-chip-active:hover {
+  background: linear-gradient(180deg, #169aca 0%, #0b7ba7 65%, #006185 100%);
+  border-color: #004c6a;
+}
+
+/* Large selection cards (HBS Skyline) */
+.hbs-choice-card {
+  min-height: 44px;
+  text-align: left;
+  border-radius: 18px;
+  padding: 0.85rem 1rem;
+  border: 1.5px solid rgba(11, 123, 167, 0.2);
+  background: linear-gradient(180deg, #ffffff 0%, #f4f9fc 100%);
+  color: #091d2e;
+  box-shadow: 0 4px 12px -6px rgba(9, 29, 46, 0.1);
+  transition: all 160ms cubic-bezier(0.22, 1, 0.36, 1);
+  cursor: pointer;
+}
+
+.hbs-choice-card:hover {
+  border-color: rgba(11, 123, 167, 0.45);
+  background: linear-gradient(180deg, #ffffff 0%, #eaf4f9 100%);
+}
+
+.hbs-choice-card-active {
+  border-color: #0b7ba7;
+  background: linear-gradient(180deg, #eef8fc 0%, #ddf0f8 100%);
+  box-shadow:
+    0 0 0 2px rgba(11, 123, 167, 0.25) inset,
+    0 8px 20px -8px rgba(11, 123, 167, 0.28);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hbs-camera-transition {
+    transition: none !important;
+  }
+}
