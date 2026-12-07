@@ -158,7 +158,7 @@ export const StudioStage: React.FC<StudioStageProps> = ({
             id="startMarke"
             role="button"
             tabIndex={0}
-            aria-label="Game Design Werkstatt starten"
+            aria-label="HBS Game Design Werkstatt starten"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0, scale: 0.98 }}
@@ -175,7 +175,7 @@ export const StudioStage: React.FC<StudioStageProps> = ({
             <div className="flex flex-col items-center justify-center gap-5 max-w-[min(92vw,62rem)]">
               <motion.img
                 src="/assets/start-logo.png"
-                alt="Game Design Werkstatt – Gemeinsam mit KI vom Lernziel zum Lernspiel."
+                alt="HBS Game Design Werkstatt – Gemeinsam mit KI vom Lernziel zum Lernspiel."
                 initial={{ y: 12, opacity: 0, scale: 0.96 }}
                 animate={{ y: 0, opacity: 1, scale: 1 }}
                 transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}

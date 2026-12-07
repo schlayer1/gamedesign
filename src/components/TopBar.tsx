@@ -39,10 +39,10 @@ export const TopBar: React.FC<TopBarProps> = ({
             </div>
             <div className="hidden sm:block pr-1">
               <div className="font-outfit font-semibold text-sm leading-tight text-hbs-slate-dark">
-                Game Design Werkstatt
+                HBS Game Design Werkstatt
               </div>
               <div className="font-mono-geist text-[10px] uppercase tracking-[0.12em] text-hbs-blue-deep">
-                HBS Kahla • 1:1 Promptlabor
+                Heimbürgeschule Kahla • Promptlabor
               </div>
             </div>
           </div>

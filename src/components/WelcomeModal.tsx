@@ -30,7 +30,7 @@ export const WelcomeModal: React.FC<WelcomeModalProps> = ({ isOpen, onClose }) =
     <KitModal
       isOpen={isOpen}
       onClose={onClose}
-      title="Willkommen in der Game Design Werkstatt"
+      title="Willkommen in der HBS Game Design Werkstatt"
       subtitle="Diese App enthält keine KI. Sie hilft dir dabei, aus einem Lernziel und einer Unterrichtsidee einen starken Startpunkt für das gemeinsame Game Design mit einer KI zu machen."
       footer={
         <KitButton variant="primary" keycap="↵" onClick={onClose}>
