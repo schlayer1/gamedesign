@@ -1,4 +1,4 @@
-/* Pure prompt builder and sanitization logic (1:1 port from GameDesign_Prompt.html).
+/* Pure prompt builder and sanitization logic for the HBS Game Design Werkstatt.
  * Zero DOM, window, or localStorage dependencies so it can be unit-tested directly. */
 
 export type FieldType = 'text' | 'liste' | 'ja';

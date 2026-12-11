@@ -18,4 +18,4 @@ npm test
 npm run build
 ```
 
-*Adaptiert nach der Vorlage „Game Design Werkstatt“ (Joana Baumgarten-Pfab / RefNetz Digitale Bildung) für das App-Portal der Heimbürgeschule Kahla.*
+*Heimbürgeschule Kahla • HBS App-Portal*

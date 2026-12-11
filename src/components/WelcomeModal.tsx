@@ -54,9 +54,7 @@ export const WelcomeModal: React.FC<WelcomeModalProps> = ({ isOpen, onClose }) =
       </div>
 
       <p className="text-[11px] text-hbs-slate-muted leading-relaxed pt-1 border-t border-hbs-blue/10">
-        Heimbürgeschule Kahla • Vorlage adaptiert nach der „Game Design Werkstatt“ (Joana
-        Baumgarten-Pfab / RefNetz Digitale Bildung) für das HBS App-Portal. 100 % lokal im
-        Browser ohne Datenübertragung.
+        Heimbürgeschule Kahla • HBS App-Portal • 100 % lokal im Browser ohne Datenübertragung.
       </p>
     </KitModal>
   );
